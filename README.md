@@ -213,44 +213,9 @@ SavingsAccount.java          CurrentAccount.java
 
 ---
 
-# 📸 Screenshots
 
-Add your project screenshots inside a folder named **screenshots**.
 
-Example
 
-```text
-screenshots/
-│
-├── menu.png
-├── create-account.png
-├── deposit.png
-├── withdraw.png
-├── balance.png
-├── account-details.png
-├── delete-account.png
-└── database.png
-```
-
-Then they will appear like this
-
-```md
-![Main Menu](screenshots/menu.png)
-
-![Create Account](screenshots/create-account.png)
-
-![Deposit](screenshots/deposit.png)
-
-![Withdraw](screenshots/withdraw.png)
-
-![Balance](screenshots/balance.png)
-
-![Account Details](screenshots/account-details.png)
-
-![Database](screenshots/database.png)
-```
-
----
 
 # 🎯 Learning Outcomes
 
@@ -294,4 +259,4 @@ Aspiring Java Backend Developer
 
 ---
 
-⭐ If you found this project useful, consider giving it a **Star** on GitHub.
+
